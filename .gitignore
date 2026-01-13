@@ -1,0 +1,7 @@
+*.class
+bin/
+out/
+.idea/
+.vscode/
+searchlist.txt
+words.txt
